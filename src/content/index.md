@@ -45,20 +45,10 @@ things i have some experience in:
 
 ### TODO FOR THE ~~insert bad word here!~~ very nice person that helps me with programming <3
 
-- [x] last.fm thingy on the right of above the divider at the top
-- [x] actually make the content above somewhat better -son
-- [x] add more social media 88x31 banners -son
-- [ ] footer stuff time
-- [ ] add another thing under this for projects and such -bin
-    - i think it would be nice to have squares, although the ratio is something
-      that has to be lookied at
-    - i think it would be cool to have like 3 or 4 next to each other could be
-      cool
-- [x] center projects section
-- [x] make projects section separate file
-- [x] add project type in projects
-- [ ] add project type
 - [ ] make space under badges in project cards go away
+- [ ] add dates & copyright in footer
+- [ ] add all projects
+- [ ] add project medium filter
 
 ---
 
